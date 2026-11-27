@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI sui Dati Logistici con Definizioni Condivise | LT Data Consulting</title>
+<meta name="description" content="Prototipo su dati sintetici: un assistente AI risponde alle domande sulla logistica con le stesse misure del report Power BI e numeri verificabili.">
+<link rel="canonical" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/">
+<link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/">
+<link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/">
+<link rel="alternate" hreflang="x-default" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/">
+<meta property="og:title" content="AI sui Dati Logistici con Definizioni Condivise | Case Study">
+<meta property="og:description" content="Prototipo su dati sintetici: un assistente AI risponde alle domande sulla logistica con le stesse misure del report Power BI e numeri verificabili.">
+<meta property="og:url" content="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.ltdataconsulting.eu/assets/img/ai-semantic-model-it.png">
+<link rel="icon" type="image/png" href="../../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="/it/" class="nav-logo"><img src="../../../assets/logo-mark.png" alt="" class="nav-mark" width="69" height="36"><span class="brand">LT <span>Data Consulting</span></span></a>
+  <ul class="nav-links">
+    <li><a href="/it/#about">Chi sono</a></li>
+    <li><a href="/it/#services">Servizi</a></li>
+    <li><a href="/it/#portfolio">Portfolio</a></li>
+    <li><a href="/it/#testimonials">Referenze</a></li>
+    <li><a href="/it/#contact">Contatti</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switch">
+      <a href="/en/case-studies/ai-questions-logistics-data/" hreflang="en" lang="en">EN</a>
+    <span class="active">IT</span>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-inner">
+    <div class="breadcrumb"><a href="/it/">Home</a> / <a href="/it/#portfolio">Portfolio</a> / Case study</div>
+    <div class="cs-badge">Progetto dimostrativo · dati sintetici</div>
+    <div class="cs-tag">Power BI · DAX · MCP · Claude</div>
+    <h1>Domande ai Dati Logistici in Linguaggio Naturale</h1>
+    <p class="cs-lead">Un prototipo in cui un assistente AI risponde in italiano alle domande sulle spedizioni usando le stesse definizioni delle misure del report Power BI. Stessi numeri da entrambe le parti, con la query e la definizione sempre visibili.</p>
+    <div class="cs-meta">
+      <div>
+        <div class="cs-meta-label">Settore</div>
+        <div class="cs-meta-value">Logistica · Distribuzione B2B</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Tipo di progetto</div>
+        <div class="cs-meta-value">Modello semantico e AI sui dati</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Servizio correlato</div>
+        <div class="cs-meta-value"><a href="/it/#svc-bi" style="color:inherit">Business Intelligence e Dashboard</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="cs-body">
+  <div class="cs-inner">
+
+    <section class="cs-section">
+      <h2>Il problema</h2>
+      <p>Un report risponde bene alle domande previste. Quelle nuove, come &quot;e al Sud, solo con un corriere, nei mesi estivi?&quot;, finiscono in coda all&#x27;analista: estrazione, filtri, calcolo, verifica.</p>
+      <p>Collegare un&#x27;AI direttamente al database sembra la scorciatoia, ma l&#x27;AI scrive le formule da sola. Due persone che fanno la stessa domanda possono ricevere numeri diversi, e diversi da quelli del report. A quel punto nessuno si fida più né dell&#x27;uno né dell&#x27;altra.</p>
+      <p>La domanda del progetto: si può dare all&#x27;AI accesso ai dati senza lasciarle inventare le definizioni?</p>
+    </section>
+
+    <section class="cs-section">
+      <h2>La soluzione</h2>
+      <p>Quattro passaggi, con le definizioni al centro:</p>
+      <div class="cs-flow">
+        <div class="cs-step"><strong>Modello</strong><span>Schema a stella: spedizioni, date, regioni, corrieri, segmenti e budget mensile</span></div>
+        <div class="cs-step"><strong>Definizioni</strong><span>17 misure scritte una sola volta, ciascuna con descrizione, sinonimi e regole d&#x27;uso</span></div>
+        <div class="cs-step"><strong>Collegamento</strong><span>Un server MCP che espone all&#x27;AI solo quattro strumenti controllati, non il database libero</span></div>
+        <div class="cs-step"><strong>Due uscite</strong><span>Il report Power BI e l&#x27;assistente AI leggono le stesse definizioni</span></div>
+      </div>
+        <figure class="cs-figure">
+          <img src="../../../assets/img/ai-semantic-model-it.png" alt="Schema: i dati alimentano un modello semantico con 17 misure, che serve sia il report Power BI sia l&#x27;assistente AI collegato via MCP" loading="lazy" width="1400" height="660">
+          <figcaption>Architettura del prototipo: un solo modello, due modi di leggerlo</figcaption>
+        </figure>
+      <h3 style="font-family:'Montserrat',sans-serif;font-weight:500;color:var(--navy);font-size:1.05rem;margin-top:2rem;">Cosa comprende</h3>
+      <div class="cs-grid">
+        <div class="cs-tile"><strong>Report Power BI</strong><span>Quattro pagine: Sintesi, Servizio, Corrieri e Budget</span></div>
+        <div class="cs-tile"><strong>Misure documentate</strong><span>Ogni misura DAX ha una descrizione leggibile da persone e AI</span></div>
+        <div class="cs-tile"><strong>Regole esplicite</strong><span>Per esempio: le consegne in 24 ore si calcolano sulle sole consegnate</span></div>
+        <div class="cs-tile"><strong>Risposte verificabili</strong><span>Ogni numero arriva con la query usata e la definizione applicata</span></div>
+        <div class="cs-tile"><strong>Linguaggio naturale</strong><span>Sinonimi come &quot;vettore&quot; per corriere o &quot;next day&quot; per consegne in 24 ore</span></div>
+        <div class="cs-tile"><strong>Domande di prova</strong><span>Un set di domande che confronta le risposte con i numeri del report</span></div>
+      </div>
+      <h3 style="font-family:'Montserrat',sans-serif;font-weight:500;color:var(--navy);font-size:1.05rem;margin-top:2rem;">Un esempio</h3>
+      <p><strong>Domanda:</strong> &quot;Siamo sopra budget sui trasporti nel 2025? In quali mesi di più?&quot;</p>
+      <p><strong>Risposta:</strong> sì. Il trasporto pesa il 7,5% del valore spedito contro il 6,8% previsto, cioè 0,73 punti sopra budget. I mesi peggiori sono gennaio (+1,28 punti), ottobre (+1,13) e febbraio (+1,03). Con la risposta arrivano la query e la definizione di incidenza usate.</p>
+      <p><strong>Domanda trabocchetto:</strong> &quot;Qual è il budget per regione?&quot; L&#x27;assistente spiega che il budget esiste solo a livello aziendale e mensile e non inventa una ripartizione.</p>
+    </section>
+
+    <section class="cs-section">
+      <h2>Risultati</h2>
+      <ul>
+        <li>Gli stessi numeri nel report e nelle risposte dell&#x27;AI, controllati sulle misure principali del 2025: 21.942 spedizioni, incidenza 7,5% contro 6,8% a budget, 51,9% di consegne in 24 ore</li>
+        <li>Domande nuove senza nuove pagine di report né estrazioni manuali</li>
+        <li>Ogni risposta si può controllare: query e definizione arrivano insieme al numero</li>
+        <li>Le domande impossibili vengono fermate: l&#x27;AI spiega il limite invece di inventare un dato</li>
+        <li>Prossimo passo: collegare l&#x27;assistente al modello Power BI pubblicato tramite i server MCP di Microsoft, così l&#x27;AI usa direttamente le misure DAX e i permessi già definiti sul modello</li>
+      </ul>
+    </section>
+
+    <section class="cs-section">
+      <h2>Stack</h2>
+      <div class="stack-list">
+        <span class="stack-tag">Power BI</span>
+        <span class="stack-tag">DAX</span>
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">DuckDB</span>
+        <span class="stack-tag">MCP</span>
+        <span class="stack-tag">Claude</span>
+      </div>
+    </section>
+
+    <p class="cs-note">Questo è un progetto dimostrativo su dati sintetici: circa 43.000 spedizioni inventate nel 2024-2025, corrieri generici, nessun cliente reale. L&#x27;architettura non dipende dall&#x27;assistente: funziona con qualsiasi client AI compatibile con MCP.</p>
+
+  </div>
+</main>
+
+<section class="cs-more">
+  <div class="cs-inner">
+    <h2>Altri progetti</h2>
+    <div class="cs-more-grid">
+      <a href="/it/case-study/analisi-performance-costi-logistici/"><small>Power BI · Python · Logistica</small>Strumento di Analisi Logistica e Costi</a>
+      <a href="/it/case-study/analisi-gruppo-networking/"><small>Demo · Power BI · Data Modeling</small>Analisi di un Gruppo di Networking</a>
+      <a href="/it/case-study/pipeline-dati-spedizioni/"><small>Python · API · Automazione</small>Pipeline Dati Spedizioni e Dashboard Interattiva</a>
+    </div>
+  </div>
+</section>
+
+<section class="cs-cta">
+  <div class="cs-inner">
+    <h2>Vuoi fare domande ai tuoi dati senza perdere il controllo dei numeri?</h2>
+    <p>Prima i dati in ordine e le definizioni condivise, poi il report e, se serve, l&#x27;assistente AI che usi già. Senza impegno.</p>
+    <a href="/it/#contact" class="btn">Contattami</a>
+    <a href="/it/#portfolio" class="btn-ghost">Tutti i progetti</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo"><img src="../../../assets/logo.jpg" alt="LT Data Consulting" width="64" height="64"></div>
+  <div class="footer-copy">© 2026 LT Data Consulting · Lorenzo Tunioli</div>
+  <div class="footer-vat">P.IVA 02838850028</div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+  // Mobile menu
+  (function () {
+    var nav = document.querySelector('nav'), btn = document.querySelector('.nav-toggle');
+    if (!nav || !btn) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+
+  // Back to top
+  (function () {
+    var t = document.querySelector('.to-top');
+    if (!t) return;
+    var check = function () { t.classList.toggle('show', window.scrollY > 600); };
+    window.addEventListener('scroll', check, { passive: true }); check();
+    t.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+</script>
+<script src="../../../assets/lang-switch.js"></script>
+</body>
+</html>

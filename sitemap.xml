@@ -3,13 +3,13 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.ltdataconsulting.eu/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/"/>
   </url>
   <url>
     <loc>https://www.ltdataconsulting.eu/it/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/"/>
   </url>
@@ -144,5 +144,17 @@
     <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/bilingual-website-search-visibility/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/sito-bilingue-visibilita-online/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/"/>
   </url>
 </urlset>
