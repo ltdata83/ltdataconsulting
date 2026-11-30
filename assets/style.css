@@ -304,3 +304,12 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 }
 
 @media (min-width: 901px) and (max-width: 1180px) { .nav-links { gap: 1.4rem; } }
+
+.footer-links a { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.55); text-decoration: none; }
+.footer-links a:hover { color: var(--blue, #2f93c8); }
+.art-table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1.5rem; font-size: 0.95rem; }
+.art-table th { text-align: left; font-family: 'Montserrat', sans-serif; font-weight: 500; color: var(--navy); border-bottom: 2px solid var(--navy); padding: 0.6rem 0.8rem; }
+.art-table td { color: var(--text-light); border-bottom: 1px solid rgba(0,0,0,0.08); padding: 0.6rem 0.8rem; }
+.art-table td:first-child { color: var(--navy); }
+@media (max-width: 600px) { .art-table { font-size: 0.85rem; } .art-table th, .art-table td { padding: 0.5rem 0.4rem; } }
+.cs-section p a { color: #2f93c8; text-underline-offset: 3px; }

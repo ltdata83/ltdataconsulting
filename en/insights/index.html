@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insights | LT Data Consulting</title>
+<meta name="description" content="Articles by Lorenzo Tunioli on data, Power BI reporting, logistics costs and AI applied to business data.">
+<link rel="canonical" href="https://www.ltdataconsulting.eu/en/insights/">
+<link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/insights/">
+<link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/articoli/">
+<link rel="alternate" hreflang="x-default" href="https://www.ltdataconsulting.eu/en/insights/">
+<meta property="og:title" content="Insights">
+<meta property="og:description" content="Articles by Lorenzo Tunioli on data, Power BI reporting, logistics costs and AI applied to business data.">
+<meta property="og:url" content="https://www.ltdataconsulting.eu/en/insights/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo"><img src="../../assets/logo-mark.png" alt="" class="nav-mark" width="69" height="36"><span class="brand">LT <span>Data Consulting</span></span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#portfolio">Portfolio</a></li>
+    <li><a href="/#testimonials">Recommendations</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switch">
+      <span class="active">EN</span>
+      <a href="/it/articoli/" hreflang="it" lang="it">IT</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-inner">
+    <div class="breadcrumb"><a href="/">Home</a> / Insights</div>
+    <h1>Insights</h1>
+    <p class="cs-lead">Practical notes on data, reporting, costs and AI, written for people who make decisions with numbers.</p>
+  </div>
+</header>
+
+<section class="cs-more">
+  <div class="cs-inner">
+    <div class="cs-more-grid">
+      <a href="/en/insights/courier-performance-indicators/"><small>Logistics · Couriers · KPIs · 9 December 2026</small>How to Spot an Underperforming Courier Quickly: 5 Indicators</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo"><img src="../../assets/logo.jpg" alt="LT Data Consulting" width="64" height="64"></div>
+  <div class="footer-copy">© 2026 LT Data Consulting · Lorenzo Tunioli</div>
+  <div class="footer-links"><a href="/it/articoli/">Articoli</a></div>
+  <div class="footer-vat">P.IVA 02838850028</div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+  // Mobile menu
+  (function () {
+    var nav = document.querySelector('nav'), btn = document.querySelector('.nav-toggle');
+    if (!nav || !btn) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+
+  // Back to top
+  (function () {
+    var t = document.querySelector('.to-top');
+    if (!t) return;
+    var check = function () { t.classList.toggle('show', window.scrollY > 600); };
+    window.addEventListener('scroll', check, { passive: true }); check();
+    t.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+</script>
+<script src="../../assets/lang-switch.js"></script>
+</body>
+</html>
