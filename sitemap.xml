@@ -181,4 +181,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/insights/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/articoli/"/>
   </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/en/services/courier-analysis/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/services/courier-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/servizi/analisi-corrieri/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/it/servizi/analisi-corrieri/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/services/courier-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/servizi/analisi-corrieri/"/>
+  </url>
 </urlset>

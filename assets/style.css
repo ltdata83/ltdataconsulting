@@ -313,3 +313,17 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 .art-table td:first-child { color: var(--navy); }
 @media (max-width: 600px) { .art-table { font-size: 0.85rem; } .art-table th, .art-table td { padding: 0.5rem 0.4rem; } }
 .cs-section p a { color: #2f93c8; text-underline-offset: 3px; }
+
+/* OFFER PAGES (fixed-price services) */
+.offer-tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 1.5rem 0 1rem; }
+.offer-tier { background: var(--white); border: 1px solid var(--cream-dark); padding: 1.8rem 1.6rem; display: flex; flex-direction: column; }
+.offer-tier.featured { border: 1px solid var(--gold); box-shadow: 0 10px 30px rgba(26,29,36,0.06); }
+.offer-tier-label { font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+.offer-tier h3 { font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 1.15rem; color: var(--navy); margin-bottom: 0.3rem; }
+.offer-price { font-family: 'Montserrat', sans-serif; font-size: 2rem; font-weight: 600; color: var(--navy); margin: 0.6rem 0 0.2rem; }
+.offer-price-note { font-size: 0.78rem; color: var(--text-light); margin-bottom: 1.2rem; }
+.offer-tier ul { margin: 0 0 1.4rem 1.1rem; color: var(--text-light); font-size: 0.92rem; }
+.offer-tier li { line-height: 1.6; margin-bottom: 0.45rem; }
+.offer-tier .offer-time { margin-top: auto; font-size: 0.85rem; color: var(--navy); border-top: 1px solid var(--cream-dark); padding-top: 0.9rem; }
+.offer-faq h3 { font-family: 'Montserrat', sans-serif; font-weight: 500; color: var(--navy); font-size: 1rem; margin: 1.6rem 0 0.4rem; }
+@media (max-width: 900px) { .offer-tiers { grid-template-columns: 1fr; } }
