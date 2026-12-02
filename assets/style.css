@@ -339,3 +339,4 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 /* Medium screens: keep the six menu items on one line */
 @media (min-width: 901px) and (max-width: 1240px) { .nav-links { gap: 1.1rem; } .nav-links a { font-size: 0.76rem; letter-spacing: 0.06em; } .nav-logo { font-size: 1.15rem; letter-spacing: 0.02em; } }
 @media (min-width: 901px) and (max-width: 1060px) { .nav-logo .brand { display: none; } }
+.art-formula { font-family: 'Montserrat', sans-serif; font-weight: 500; color: var(--navy) !important; background: rgba(47,147,200,0.08); border-left: 3px solid #2f93c8; padding: 0.8rem 1rem; margin: 0.5rem 0 1.2rem; }
