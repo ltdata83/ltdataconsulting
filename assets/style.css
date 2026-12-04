@@ -327,3 +327,5 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 .offer-tier .offer-time { margin-top: auto; font-size: 0.85rem; color: var(--navy); border-top: 1px solid var(--cream-dark); padding-top: 0.9rem; }
 .offer-faq h3 { font-family: 'Montserrat', sans-serif; font-weight: 500; color: var(--navy); font-size: 1rem; margin: 1.6rem 0 0.4rem; }
 @media (max-width: 900px) { .offer-tiers { grid-template-columns: 1fr; } }
+.cs-meta.cs-meta-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .cs-meta.cs-meta-4 { grid-template-columns: 1fr; } }
