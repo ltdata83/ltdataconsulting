@@ -334,3 +334,7 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 .back-link { display: inline-block; margin-bottom: 1.2rem; color: var(--gold); text-decoration: none; font-size: 0.9rem; }
 .back-link:hover { color: var(--gold-light); }
 .back-link[hidden] { display: none; }
+
+/* Medium screens: keep the six menu items on one line */
+@media (min-width: 901px) and (max-width: 1240px) { .nav-links { gap: 1.1rem; } .nav-links a { font-size: 0.76rem; letter-spacing: 0.06em; } .nav-logo { font-size: 1.15rem; letter-spacing: 0.02em; } }
+@media (min-width: 901px) and (max-width: 1060px) { .nav-logo .brand { display: none; } }
