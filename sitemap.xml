@@ -147,13 +147,13 @@
   </url>
   <url>
     <loc>https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/"/>
   </url>
   <url>
     <loc>https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/"/>
   </url>
@@ -192,5 +192,17 @@
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/services/courier-analysis/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/servizi/analisi-corrieri/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/demo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/demo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/demo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/"/>
   </url>
 </urlset>

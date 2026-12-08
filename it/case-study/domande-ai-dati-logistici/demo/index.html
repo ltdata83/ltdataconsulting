@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo: Domande ai Dati Logistici con l&#x27;AI | LT Data Consulting</title>
+<meta name="description" content="Prova il prototipo: il report Power BI e le risposte dell&#x27;AI con query e definizioni visibili. Dati sintetici, stessi numeri da entrambe le parti.">
+<link rel="canonical" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/">
+<link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/demo/">
+<link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/">
+<link rel="alternate" hreflang="x-default" href="https://www.ltdataconsulting.eu/en/case-studies/ai-questions-logistics-data/demo/">
+<meta property="og:title" content="Demo: Domande ai Dati Logistici con l&#x27;AI">
+<meta property="og:description" content="Prova il prototipo: il report Power BI e le risposte dell&#x27;AI con query e definizioni visibili. Dati sintetici, stessi numeri da entrambe le parti.">
+<meta property="og:url" content="https://www.ltdataconsulting.eu/it/case-study/domande-ai-dati-logistici/demo/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.ltdataconsulting.eu/assets/img/ai-semantic-model-it.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+
+<style>
+.demo-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.5rem;align-items:start}
+.demo-card{background:var(--white);border:1px solid var(--cream-dark);border-radius:10px;padding:1.25rem}
+.demo-card h2{font-family:'Montserrat',sans-serif;font-weight:500;color:var(--navy);font-size:1.15rem;margin-bottom:.35rem}
+.demo-card>p{color:var(--text-light);font-size:.9rem;line-height:1.6;margin-bottom:1rem}
+.rep-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.rep-tabs button,.qa-list button{font:inherit;cursor:pointer;border:1px solid var(--cream-dark);background:var(--cream);color:var(--navy);border-radius:999px;padding:.4rem .85rem;font-size:.85rem}
+.rep-tabs button[aria-selected=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.rep-view img{display:block;width:100%;height:auto;border:1px solid var(--cream-dark);border-radius:6px}
+.rep-view figure{margin:0}
+.qa-list{display:flex;flex-direction:column;gap:.45rem;margin-bottom:1rem}
+.qa-list button{border-radius:8px;text-align:left;line-height:1.4}
+.qa-list button[aria-pressed=true]{border-color:var(--gold);background:#eaf5fb}
+.qa-thread{border-top:1px solid var(--cream-dark);padding-top:1rem;min-height:8rem}
+.qa-who{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-light);margin-bottom:.3rem}
+.qa-q{background:var(--navy);color:var(--white);border-radius:10px 10px 2px 10px;padding:.7rem .9rem;margin:0 0 1rem auto;max-width:90%;width:fit-content;font-size:.92rem}
+.qa-a{background:var(--cream);border-radius:10px 10px 10px 2px;padding:.8rem .95rem;font-size:.92rem;line-height:1.6;color:var(--text)}
+.qa-a p{margin-bottom:.6rem}.qa-a p:last-child{margin-bottom:0}
+.qa-a strong{font-weight:600;color:var(--navy)}
+.qa-table{overflow-x:auto;margin:.8rem 0 .2rem}
+.qa-table table{border-collapse:collapse;width:100%;font-size:.82rem;background:var(--white)}
+.qa-table th,.qa-table td{padding:.4rem .55rem;border-bottom:1px solid var(--cream-dark);text-align:left;white-space:nowrap}
+.qa-table th{font-weight:500;color:var(--text-light)}
+.qa-table th.num,.qa-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.qa-how{margin-top:.8rem;font-size:.85rem}
+.qa-how summary{cursor:pointer;color:var(--gold);font-weight:500}
+.qa-k{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-light);margin:.9rem 0 .3rem}
+.qa-how pre{background:var(--navy);color:#e6edf3;border-radius:6px;padding:.7rem .8rem;overflow-x:auto;font-size:.76rem;line-height:1.5}
+.qa-how pre.qa-err{background:#3a2a1a;color:#ffd9a8}
+.qa-defs{margin:0 0 0 1.1rem;color:var(--text-light);line-height:1.55}
+.qa-defs code{color:var(--navy)}
+.demo-pane{display:none}.demo-pane.on{display:block}
+.demo-back{display:inline-block;margin-top:1.2rem;color:var(--gold);text-decoration:none;font-size:.9rem}
+@media(max-width:900px){.demo-grid{grid-template-columns:1fr}}
+</style>
+
+</head>
+<body>
+
+<nav>
+  <a href="/it/" class="nav-logo"><img src="/assets/logo-mark.png" alt="" class="nav-mark" width="69" height="36"><span class="brand">LT <span>Data Consulting</span></span></a>
+  <ul class="nav-links">
+    <li><a href="/it/#about">Chi sono</a></li><li><a href="/it/#services">Servizi</a></li><li><a href="/it/#portfolio">Portfolio</a></li><li><a href="/it/#testimonials">Referenze</a></li><li><a href="/it/#contact">Contatti</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switch">
+    <a href="/en/case-studies/ai-questions-logistics-data/demo/" hreflang="en" lang="en">EN</a>
+    <span class="active">IT</span>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-inner">
+    <div class="breadcrumb"><a href="/it/">Home</a> / <a href="/it/#portfolio">Portfolio</a> / <a href="/it/case-study/domande-ai-dati-logistici/">Case study</a> / Demo</div>
+    <div class="cs-badge">Demo · dati sintetici</div>
+    <div class="cs-tag">Power BI · DAX · MCP · Claude</div>
+    <h1>Prova la Demo: Report e Domande in Linguaggio Naturale</h1>
+    <p class="cs-lead">Da una parte quello che vede chi apre il report, dall'altra quello che risponde l'assistente AI alle domande. Sotto ogni risposta puoi controllare lo strumento chiamato, la definizione usata e la query eseguita.</p>
+    <a class="demo-back" href="/it/case-study/domande-ai-dati-logistici/">← Torna al case study</a>
+  </div>
+</header>
+
+<main class="cs-body">
+  <div class="cs-inner" style="max-width:1200px">
+    <div class="demo-grid">
+      <section class="demo-card" aria-labelledby="rep-h">
+        <h2 id="rep-h">Il report Power BI</h2>
+        <p>Quattro pagine costruite sulle stesse 17 misure che usa l'assistente.</p>
+        <div class="rep-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">Sintesi</button><button type="button" role="tab" aria-selected="false" data-i="1">Servizio</button><button type="button" role="tab" aria-selected="false" data-i="2">Corrieri</button><button type="button" role="tab" aria-selected="false" data-i="3">Budget 2025</button></div>
+        <div class="rep-view"><figure class="demo-pane on" data-i="0"><a href="/assets/img/demo-report-sintesi.png" target="_blank" rel="noopener"><img src="/assets/img/demo-report-sintesi.png" alt="Power BI: Sintesi" width="932" height="520" loading="eager"></a></figure><figure class="demo-pane" data-i="1"><a href="/assets/img/demo-report-servizio.png" target="_blank" rel="noopener"><img src="/assets/img/demo-report-servizio.png" alt="Power BI: Servizio" width="932" height="520" loading="lazy"></a></figure><figure class="demo-pane" data-i="2"><a href="/assets/img/demo-report-corrieri.png" target="_blank" rel="noopener"><img src="/assets/img/demo-report-corrieri.png" alt="Power BI: Corrieri" width="932" height="520" loading="lazy"></a></figure><figure class="demo-pane" data-i="3"><a href="/assets/img/demo-report-budget.png" target="_blank" rel="noopener"><img src="/assets/img/demo-report-budget.png" alt="Power BI: Budget 2025" width="932" height="520" loading="lazy"></a></figure></div>
+      </section>
+      <section class="demo-card" aria-labelledby="chat-h">
+        <h2 id="chat-h">Chiedi ai dati</h2>
+        <p>Scegli una domanda. Le risposte sono state generate dal motore della demo e salvate qui: i numeri sono quelli reali del modello, non scritti a mano.</p>
+        <div class="qa-list"><button type="button" aria-pressed="true" data-q="budget">Siamo sopra budget sui trasporti nel 2025? In quali mesi di più?</button><button type="button" aria-pressed="false" data-q="area">Quante consegne arrivano in 24 ore nelle varie aree?</button><button type="button" aria-pressed="false" data-q="corrieri">Come si confrontano i corrieri nel 2025?</button><button type="button" aria-pressed="false" data-q="sud">Al Sud, d&#x27;estate, quale corriere consegna più in fretta?</button><button type="button" aria-pressed="false" data-q="extra">Quanto ci costano giacenze e resi, corriere per corriere?</button><button type="button" aria-pressed="false" data-q="regione">Qual è il budget dei trasporti per regione?</button></div>
+        <div class="qa-thread" aria-live="polite"><div class="demo-pane on" data-q="budget"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Siamo sopra budget sui trasporti nel 2025? In quali mesi di più?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Sì. Nel 2025 il trasporto pesa il <strong>7,5%</strong> del valore spedito, contro il <strong>6,8%</strong> previsto a budget: <strong>0,73 punti sopra</strong>.</p><p>I mesi peggiori sono gennaio (+1,28 punti), ottobre (+1,13) e febbraio (+1,03).</p><div class="qa-table"><table><thead><tr><th class=num>Incidenza reale</th><th class=num>Incidenza a budget</th><th class=num>Scostamento</th></tr></thead><tbody><tr><td class=num>7,5%</td><td class=num>6,8%</td><td class=num>+0,73 pp</td></tr></tbody></table></div><div class="qa-table"><table><thead><tr><th>Mese</th><th class=num>Scostamento</th></tr></thead><tbody><tr><td>gen</td><td class=num>+1,28 pp</td></tr><tr><td>ott</td><td class=num>+1,13 pp</td></tr><tr><td>feb</td><td class=num>+1,03 pp</td></tr></tbody></table></div><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;incidenza_costo_trasporto&quot;,
+    &quot;budget_incidenza&quot;,
+    &quot;scostamento_budget_pp&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  }
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>incidenza_costo_trasporto</code>: Costo di trasporto in percentuale del valore ordini spedito</li><li><code>budget_incidenza</code>: Incidenza del costo di trasporto prevista a budget (media dei mesi selezionati)</li><li><code>scostamento_budget_pp</code>: Incidenza reale meno incidenza a budget, in punti percentuali (positivo = sopra budget)</li></ul><div class="qa-k">Query eseguita</div><pre><code>SELECT SUM(f.costo_trasporto_eur) / NULLIF(SUM(f.valore_ordine_eur), 0) AS incidenza_costo_trasporto
+FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+WHERE d.anno IN (?)</code></pre><div class="qa-k">Query eseguita</div><pre><code>WITH m AS (
+  SELECT d.anno, d.trimestre, d.mese,
+         SUM(f.costo_trasporto_eur) AS costo, SUM(f.valore_ordine_eur) AS valore
+  FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+  WHERE d.anno IN (?)
+  GROUP BY 1, 2, 3)
+SELECT 
+  SUM(m.valore * b.budget_incidenza_costo) / SUM(m.valore) AS budget_incidenza,
+  (SUM(m.costo) / SUM(m.valore) - SUM(m.valore * b.budget_incidenza_costo) / SUM(m.valore)) * 100 AS scostamento_budget_pp
+FROM m JOIN fact_budget b ON b.anno = m.anno AND b.mese = m.mese</code></pre><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;scostamento_budget_pp&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;mese&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  },
+  &quot;ordina_per&quot;: &quot;scostamento_budget_pp&quot;,
+  &quot;limite&quot;: 3
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>scostamento_budget_pp</code>: Incidenza reale meno incidenza a budget, in punti percentuali (positivo = sopra budget)</li></ul><div class="qa-k">Query eseguita</div><pre><code>WITH m AS (
+  SELECT d.anno, d.trimestre, d.mese,
+         SUM(f.costo_trasporto_eur) AS costo, SUM(f.valore_ordine_eur) AS valore
+  FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+  WHERE d.anno IN (?)
+  GROUP BY 1, 2, 3)
+SELECT m.mese, 
+  SUM(m.valore * b.budget_incidenza_costo) / SUM(m.valore) AS budget_incidenza,
+  (SUM(m.costo) / SUM(m.valore) - SUM(m.valore * b.budget_incidenza_costo) / SUM(m.valore)) * 100 AS scostamento_budget_pp
+FROM m JOIN fact_budget b ON b.anno = m.anno AND b.mese = m.mese
+GROUP BY m.mese</code></pre></details></div></div><div class="demo-pane" data-q="area"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Quante consegne arrivano in 24 ore nelle varie aree?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Nel 2025 il Nord-Ovest arriva al <strong>67,7%</strong> di consegne in 24 ore, il Nord-Est al 62,9% e il Centro al 55,1%. Il Sud scende al <strong>23,1%</strong> e le Isole all'<strong>1,9%</strong>.</p><p>Le percentuali sono calcolate sulle sole spedizioni consegnate, come nel report.</p><div class="qa-table"><table><thead><tr><th>Area</th><th class=num>Consegne 24h</th><th class=num>Consegnate</th></tr></thead><tbody><tr><td>Nord-Ovest</td><td class=num>67,7%</td><td class=num>6.881</td></tr><tr><td>Nord-Est</td><td class=num>62,9%</td><td class=num>4.877</td></tr><tr><td>Centro</td><td class=num>55,1%</td><td class=num>4.094</td></tr><tr><td>Sud</td><td class=num>23,1%</td><td class=num>3.289</td></tr><tr><td>Isole</td><td class=num>1,9%</td><td class=num>1.605</td></tr></tbody></table></div><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;consegne_24h&quot;,
+    &quot;spedizioni_consegnate&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;area&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  },
+  &quot;ordina_per&quot;: &quot;consegne_24h&quot;
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>consegne_24h</code>: Quota di consegne avvenute entro 1 giorno lavorativo, sul totale delle consegnate</li><li><code>spedizioni_consegnate</code>: Spedizioni con stato Consegnata</li></ul><div class="qa-k">Query eseguita</div><pre><code>SELECT r.area AS area, COUNT(*) FILTER (WHERE f.giorni_lavorativi_consegna = 1) * 1.0 / NULLIF(COUNT(*) FILTER (WHERE f.stato = &#x27;Consegnata&#x27;), 0) AS consegne_24h, COUNT(*) FILTER (WHERE f.stato = &#x27;Consegnata&#x27;) AS spedizioni_consegnate
+FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+WHERE d.anno IN (?)
+GROUP BY 1</code></pre></details></div></div><div class="demo-pane" data-q="corrieri"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Come si confrontano i corrieri nel 2025?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Il Corriere A gestisce più spedizioni (12.078) e ha la quota più alta di consegne in 24 ore (57,5%). Il Corriere B costa meno per spedizione (€ 7,52) ma ha più giacenze (4,8%).</p><p>Il Corriere C costa € 47,75 a spedizione, ma fa un altro servizio (pallet e voluminosi): il suo costo non è confrontabile con gli altri due.</p><div class="qa-table"><table><thead><tr><th>Corriere</th><th>Servizio</th><th class=num>Spedizioni</th><th class=num>Costo medio</th><th class=num>Consegne 24h</th><th class=num>Tasso giacenza</th></tr></thead><tbody><tr><td>Corriere A</td><td>Nazionale standard</td><td class=num>12.078</td><td class=num>€ 8,59</td><td class=num>57,5%</td><td class=num>3,1%</td></tr><tr><td>Corriere B</td><td>Nazionale economico</td><td class=num>7.181</td><td class=num>€ 7,52</td><td class=num>50,1%</td><td class=num>4,8%</td></tr><tr><td>Corriere C</td><td>Pallet e voluminosi</td><td class=num>2.683</td><td class=num>€ 47,75</td><td class=num>32,2%</td><td class=num>2,0%</td></tr></tbody></table></div><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;spedizioni&quot;,
+    &quot;costo_medio_spedizione&quot;,
+    &quot;consegne_24h&quot;,
+    &quot;tasso_giacenza&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;corriere&quot;,
+    &quot;tipo_servizio&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  },
+  &quot;ordina_per&quot;: &quot;spedizioni&quot;
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>spedizioni</code>: Numero di spedizioni partite</li><li><code>costo_medio_spedizione</code>: Costo di trasporto medio per spedizione</li><li><code>consegne_24h</code>: Quota di consegne avvenute entro 1 giorno lavorativo, sul totale delle consegnate</li><li><code>tasso_giacenza</code>: Quota di spedizioni finite in giacenza</li></ul><div class="qa-k">Query eseguita</div><pre><code>SELECT f.corriere AS corriere, c.tipo_servizio AS tipo_servizio, COUNT(*) AS spedizioni, SUM(f.costo_trasporto_eur) / NULLIF(COUNT(*), 0) AS costo_medio_spedizione, COUNT(*) FILTER (WHERE f.giorni_lavorativi_consegna = 1) * 1.0 / NULLIF(COUNT(*) FILTER (WHERE f.stato = &#x27;Consegnata&#x27;), 0) AS consegne_24h, COUNT(*) FILTER (WHERE f.stato = &#x27;In giacenza&#x27;) * 1.0 / NULLIF(COUNT(*), 0) AS tasso_giacenza
+FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+WHERE d.anno IN (?)
+GROUP BY 1, 2</code></pre></details></div></div><div class="demo-pane" data-q="sud"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Al Sud, d&#x27;estate, quale corriere consegna più in fretta?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Tra giugno e agosto 2025, al Sud, il Corriere A consegna in 24 ore il <strong>23,6%</strong> delle spedizioni e il Corriere B il 21,4%. Entrambi impiegano in media 2,13 giorni lavorativi.</p><p>Il Corriere C è più lento (6,3% in 24 ore, 2,37 giorni), ma su sole 79 consegne: un campione piccolo.</p><div class="qa-table"><table><thead><tr><th>Corriere</th><th class=num>Consegne 24h</th><th class=num>Giorni medi</th><th class=num>Consegnate</th></tr></thead><tbody><tr><td>Corriere A</td><td class=num>23,6%</td><td class=num>2,13</td><td class=num>369</td></tr><tr><td>Corriere B</td><td class=num>21,4%</td><td class=num>2,13</td><td class=num>215</td></tr><tr><td>Corriere C</td><td class=num>6,3%</td><td class=num>2,37</td><td class=num>79</td></tr></tbody></table></div><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;consegne_24h&quot;,
+    &quot;tempo_medio_consegna&quot;,
+    &quot;spedizioni_consegnate&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;corriere&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025,
+    &quot;area&quot;: &quot;Sud&quot;,
+    &quot;mese&quot;: [
+      6,
+      7,
+      8
+    ]
+  },
+  &quot;ordina_per&quot;: &quot;consegne_24h&quot;
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>consegne_24h</code>: Quota di consegne avvenute entro 1 giorno lavorativo, sul totale delle consegnate</li><li><code>tempo_medio_consegna</code>: Giorni lavorativi medi tra spedizione e consegna (solo consegnate)</li><li><code>spedizioni_consegnate</code>: Spedizioni con stato Consegnata</li></ul><div class="qa-k">Query eseguita</div><pre><code>SELECT f.corriere AS corriere, COUNT(*) FILTER (WHERE f.giorni_lavorativi_consegna = 1) * 1.0 / NULLIF(COUNT(*) FILTER (WHERE f.stato = &#x27;Consegnata&#x27;), 0) AS consegne_24h, AVG(f.giorni_lavorativi_consegna) AS tempo_medio_consegna, COUNT(*) FILTER (WHERE f.stato = &#x27;Consegnata&#x27;) AS spedizioni_consegnate
+FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+WHERE d.anno IN (?) AND r.area IN (?) AND d.mese IN (?, ?, ?)
+GROUP BY 1</code></pre></details></div></div><div class="demo-pane" data-q="extra"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Quanto ci costano giacenze e resi, corriere per corriere?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Nel 2025 gli addebiti extra sono € 3.331 per il Corriere A, € 2.748 per il B e € 1.515 per il C. Il tasso di resi è simile per tutti, intorno all'1%.</p><p>Questi importi non sono compresi nel costo di trasporto: il modello li tiene separati apposta.</p><div class="qa-table"><table><thead><tr><th>Corriere</th><th class=num>Addebiti extra</th><th class=num>Giacenze</th><th class=num>Tasso resi</th></tr></thead><tbody><tr><td>Corriere A</td><td class=num>€ 3.331</td><td class=num>377</td><td class=num>1,1%</td></tr><tr><td>Corriere B</td><td class=num>€ 2.748</td><td class=num>342</td><td class=num>1,0%</td></tr><tr><td>Corriere C</td><td class=num>€ 1.515</td><td class=num>55</td><td class=num>1,2%</td></tr></tbody></table></div><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;addebiti_extra&quot;,
+    &quot;giacenze&quot;,
+    &quot;tasso_resi&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;corriere&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  },
+  &quot;ordina_per&quot;: &quot;addebiti_extra&quot;
+})</code></pre><div class="qa-k">Definizioni applicate</div><ul class="qa-defs"><li><code>addebiti_extra</code>: Addebiti aggiuntivi dei corrieri (giacenze, resi)</li><li><code>giacenze</code>: Spedizioni ferme in giacenza</li><li><code>tasso_resi</code>: Quota di spedizioni rientrate al mittente</li></ul><div class="qa-k">Query eseguita</div><pre><code>SELECT f.corriere AS corriere, SUM(f.addebiti_extra_eur) AS addebiti_extra, COUNT(*) FILTER (WHERE f.stato = &#x27;In giacenza&#x27;) AS giacenze, COUNT(*) FILTER (WHERE f.stato = &#x27;Reso&#x27;) * 1.0 / NULLIF(COUNT(*), 0) AS tasso_resi
+FROM fact_spedizioni f
+  JOIN dim_data d ON d.data = f.data_spedizione
+  JOIN dim_regione r ON r.regione = f.regione
+  JOIN dim_corriere c ON c.corriere = f.corriere
+WHERE d.anno IN (?)
+GROUP BY 1</code></pre></details></div></div><div class="demo-pane" data-q="regione"><div class="qa-who" style="text-align:right">Tu</div><div class="qa-q">Qual è il budget dei trasporti per regione?</div><div class="qa-who">Assistente</div><div class="qa-a"><p>Non esiste. Il budget è definito solo a livello aziendale e mese per mese, quindi non si può dividere per regione.</p><p>Posso mostrarti il confronto con il budget per mese, oppure l'incidenza reale per regione senza budget.</p><details class="qa-how"><summary>Come è stato calcolato</summary><div class="qa-k">Strumento chiamato dall'AI</div><pre><code>interroga({
+  &quot;metriche&quot;: [
+    &quot;budget_incidenza&quot;
+  ],
+  &quot;dimensioni&quot;: [
+    &quot;regione&quot;
+  ],
+  &quot;filtri&quot;: {
+    &quot;anno&quot;: 2025
+  }
+})</code></pre><div class="qa-k">Risposta dello strumento</div><pre class="qa-err"><code>Le metriche di budget si possono raggruppare solo per anno, trimestre o mese.</code></pre></details></div></div></div>
+      </section>
+    </div>
+
+    <div class="cs-section" style="margin-top:3rem">
+      <h2>Controlla tu</h2>
+      <p>Confronta le risposte con il report: nella pagina Budget 2025 trovi incidenza 7,55%, budget 6,81% e scostamento +0,73, con gennaio, ottobre e febbraio come mesi peggiori. Il report mostra due decimali, le risposte uno. Le altre pagine partono da tutti gli anni: per confrontarle con le risposte, scegli 2025 nel filtro anno. Clicca su un'immagine per ingrandirla.</p>
+      <h2 style="margin-top:2rem">Cosa arriva dopo</h2>
+      <p>Questa pagina mostra risposte già calcolate. Il passo successivo è la chat dal vivo: domande libere, con l'AI che usa gli stessi strumenti e le stesse definizioni.</p>
+    </div>
+    <p class="cs-note">Dati sintetici: circa 43.000 spedizioni inventate nel 2024-2025, corrieri generici, nessun cliente reale.</p>
+  </div>
+</main>
+
+<section class="cs-cta">
+  <div class="cs-inner">
+    <h2>Vuoi la stessa cosa sui tuoi dati?</h2>
+    <p>Prima le definizioni condivise, poi il report e l'assistente. Si parte da una chiamata gratuita per capire se posso esserti utile.</p>
+    <a href="/it/#contact" class="btn">Contattami</a>
+    <a href="/it/case-study/domande-ai-dati-logistici/" class="btn-ghost">Leggi il case study</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo"><img src="/assets/logo.jpg" alt="LT Data Consulting" width="64" height="64"></div>
+  <div class="footer-copy">© 2026 LT Data Consulting · Lorenzo Tunioli</div>
+  <div class="footer-links"><a href="/it/articoli/">Articoli</a></div>
+  <div class="footer-vat">P.IVA 02838850028</div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+  (function () {
+    var nav = document.querySelector('nav'), btn = document.querySelector('.nav-toggle');
+    if (!nav || !btn) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+  (function () {
+    var t = document.querySelector('.to-top');
+    if (!t) return;
+    var check = function () { t.classList.toggle('show', window.scrollY > 600); };
+    window.addEventListener('scroll', check, { passive: true }); check();
+    t.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+  // Report tabs
+  document.querySelectorAll('.rep-tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.rep-tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.rep-view .demo-pane').forEach(function (p) { p.classList.toggle('on', p.dataset.i === b.dataset.i); });
+    });
+  });
+  // Questions
+  document.querySelectorAll('.qa-list button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.qa-list button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.qa-thread .demo-pane').forEach(function (p) { p.classList.toggle('on', p.dataset.q === b.dataset.q); });
+    });
+  });
+</script>
+<script src="/assets/lang-switch.js"></script>
+</body>
+</html>
