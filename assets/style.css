@@ -329,3 +329,8 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
 @media (max-width: 900px) { .offer-tiers { grid-template-columns: 1fr; } }
 .cs-meta.cs-meta-4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .cs-meta.cs-meta-4 { grid-template-columns: 1fr; } }
+
+/* Back to the page the visitor came from (assets/back-link.js) */
+.back-link { display: inline-block; margin-bottom: 1.2rem; color: var(--gold); text-decoration: none; font-size: 0.9rem; }
+.back-link:hover { color: var(--gold-light); }
+.back-link[hidden] { display: none; }
