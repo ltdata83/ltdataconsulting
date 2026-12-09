@@ -124,6 +124,7 @@ nav {
   margin: 2rem 0;
 }
 .cs-figure img { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; }
+.cs-figure video { display: block; width: 540px; max-width: 100%; height: auto; margin: 0 auto; background: #1A1D24; }
 .cs-figure figcaption {
   font-size: 0.8rem; color: var(--text-light); padding: 0.75rem 1rem;
   border-top: 1px solid var(--cream-dark);
