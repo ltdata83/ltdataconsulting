@@ -182,6 +182,8 @@
     transition: border-color 0.25s, color 0.25s;
   }
 
+  .guide-link { display: inline-block; margin-top: 1rem; font-size: 0.85rem; color: var(--gold); text-decoration: none; }
+  .guide-link:hover { color: var(--gold-light); }
   .hero-cta-ghost:hover { border-color: var(--gold); color: var(--gold); }
 
   .hero-proof {
@@ -504,6 +506,9 @@
   }
   a.portfolio-link[data-lang="it"] { display: none; }
   body.it a.portfolio-link[data-lang="it"] { display: inline-block; }
+  a.guide-link[data-lang="it"] { display: none; }
+  body.it a.guide-link[data-lang="en"] { display: none; }
+  body.it a.guide-link[data-lang="it"] { display: inline-block; }
 
   .stack-tag {
     font-size: 0.65rem; padding: 0.2rem 0.6rem;
@@ -744,6 +749,8 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
           <span data-lang="it">Portfolio</span>
         </a>
       </div>
+      <a href="/en/site-guide/" class="guide-link" data-lang="en">First time here? Site guide →</a>
+      <a href="/it/guida/" class="guide-link" data-lang="it">Prima volta qui? Guida al sito →</a>
       <a href="#testimonials" class="hero-proof">
         <span class="hero-proof-stars" aria-hidden="true">★★★★★</span>
         <span data-lang="en">5.0 from 2 LinkedIn reviews · Read the recommendations →</span>
@@ -1097,6 +1104,8 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
         <span data-lang="en">Selected <em>project work</em></span>
         <span data-lang="it">Progetti <em>selezionati</em></span>
       </h2>
+      <a href="/en/site-guide/" class="guide-link" data-lang="en">All projects by theme →</a>
+      <a href="/it/guida/" class="guide-link" data-lang="it">Tutti i progetti divisi per tema →</a>
     </div>
     <div class="portfolio-grid">
       <div class="portfolio-card">
