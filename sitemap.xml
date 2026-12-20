@@ -207,14 +207,26 @@
   </url>
   <url>
     <loc>https://www.ltdataconsulting.eu/en/site-guide/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/site-guide/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/guida/"/>
   </url>
   <url>
     <loc>https://www.ltdataconsulting.eu/it/guida/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/site-guide/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/guida/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/en/case-studies/ai-agent-expense-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-agent-expense-app/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/app-spese-agente-ai/"/>
+  </url>
+  <url>
+    <loc>https://www.ltdataconsulting.eu/it/case-study/app-spese-agente-ai/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ltdataconsulting.eu/en/case-studies/ai-agent-expense-app/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.ltdataconsulting.eu/it/case-study/app-spese-agente-ai/"/>
   </url>
 </urlset>
