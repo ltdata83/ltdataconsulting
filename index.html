@@ -160,6 +160,15 @@
     max-width: 480px;
   }
 
+  .hero-bridge {
+    font-size: 1rem; line-height: 1.7; font-weight: 500;
+    color: rgba(255,255,255,0.92);
+    border-left: 3px solid var(--gold);
+    padding-left: 1rem;
+    margin: -1rem 0 2.5rem;
+    max-width: 480px;
+  }
+
   .hero-cta {
     display: inline-flex; align-items: center; gap: 0.75rem;
     background: var(--gold);
@@ -497,6 +506,7 @@
   .service-prices li { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.84rem; line-height: 1.5; color: rgba(255,255,255,0.7); padding: 0.25rem 0; }
   .service-prices li strong { color: #fff; font-weight: 500; white-space: nowrap; }
   .service-prices-note { font-size: 0.75rem; color: rgba(255,255,255,0.45); margin-top: 0.5rem; }
+  .services-other { font-family: 'Montserrat', sans-serif; font-size: 1.15rem; font-weight: 600; color: var(--white); margin: 3rem 0 1.25rem; }
   .services-quote-note { margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted, #6b7280); text-align: center; }
   .service-card[id] { scroll-margin-top: 90px; }
   .service-card.flash { position: relative; z-index: 1; animation: svcFlash 4s ease-out; }
@@ -738,6 +748,12 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
       </p>
       <p class="hero-sub" data-lang="it">
         Trasformo dati di vendita, operativi e di costo sparsi tra Excel, gestionali e API in report Power BI affidabili, interrogabili anche in linguaggio naturale.
+      </p>
+      <p class="hero-bridge" data-lang="en">
+        I come from business, not IT: I start from the decisions to be made, get departments to agree on the numbers, then build the report.
+      </p>
+      <p class="hero-bridge" data-lang="it">
+        Vengo dal business, non dall'informatica: parto dalle decisioni da prendere, metto d'accordo i reparti sui numeri e poi costruisco il report.
       </p>
       <div>
         <a href="#contact" class="hero-cta">
@@ -1044,6 +1060,9 @@ nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45d
         <a href="/en/case-studies/ai-questions-logistics-data/" class="portfolio-link" data-lang="en">See an example →</a>
         <a href="/it/case-study/domande-ai-dati-logistici/" class="portfolio-link" data-lang="it">Vedi un esempio →</a>
       </div>
+    </div>
+    <h3 class="services-other"><span data-lang="en">Other services</span><span data-lang="it">Altri servizi</span></h3>
+    <div class="services-grid">
       <div class="service-card" id="svc-territorial">
         <span class="service-icon">🗺️</span>
         <div class="service-title" data-lang="en">Where Your Customers Are: Location Analytics</div>
